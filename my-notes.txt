@@ -1,2 +1,2 @@
 Throw back Thursday
-I have successfully made my fisrt git commit
+I have successfully made my first git commit
